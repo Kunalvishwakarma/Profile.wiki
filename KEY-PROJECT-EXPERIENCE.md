@@ -142,4 +142,32 @@ The project was initiated to reduce the on-premises footprint and migrate all bu
 - Collaborated with cross-functional teams to ensure seamless integration of IT systems, achieving 100% operational readiness  
 
 ---
+## **Project #16: HMH Network & Branch Office Decommission (Global Sites)**
+
+### **Aberdeen, Scotland**
+- Existing Network equip handover to Client
+- Decommission Branch Office services specific to Client
+- Disconnect building from existing Shared WAN Connectivity
+
+---
+
+### **Macae, Brazil**
+- Existing Network equipment handover to HMH
+- Decommission Branch Office SERVERS & Services
+- Cease wAN Orange managed Services, HMH to retain circuit
+
+---
+
+### **Singapore**
+- Existing Network equipment handover to HMH
+- Decommission Branch Office SERVERS, Services
+- Cease wAN Orange managed Services, - HMH to retain circuit
+
+---
+
+### **Germany**
+- Network equipment handover to HMH
+- Decommission wipre WLC & Handover to HMH
+- Decommission Firewall Physical Server & Appliance, Handover
+- Cease wAN Orange managed Services, - HMH to retain circuit
 
