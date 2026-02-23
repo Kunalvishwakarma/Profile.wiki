@@ -142,7 +142,7 @@ The project was initiated to reduce the on-premises footprint and migrate all bu
 - Collaborated with cross-functional teams to ensure seamless integration of IT systems, achieving 100% operational readiness  
 
 ---
-## **Project #16: HMH Network & Branch Office Decommission (Global Sites)**
+## **Project #14: HMH Network & Branch Office Decommission (Global Sites)**
 
 ### **Aberdeen, Scotland**
 - Existing Network equip handover to Client
