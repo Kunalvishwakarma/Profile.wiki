@@ -2,6 +2,17 @@
 
 **A curated collection of client, stakeholder, and team feedback received across multiple global projects and delivery engagements.**
 
+---
+"We have chosen Kunal as the cloud architect to work on an important project for Microsoft. Kunal has demonstrated exceptional engineering skills with a strong focus on the tasks assigned, and possesses a remarkable ability to work collaboratively in a team. I believe Kunal is a valuable asset and a skilled architect for any account."
+
+Best regards,
+Riccardo
+ 
+Riccardo Raggi
+CIS GTTP - Snr Project Manager
+
+---
+
 Hi Team,  
 I have been asked to give You all feedback regarding Kunal Vishwakarma. I will do so with the perspective of me being sort of team leader while my manager was on parental leave (march-August) and my thoughts in general. I believe I speak the whole hired in team when providing the feedback.
 
